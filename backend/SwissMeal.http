@@ -1,0 +1,6 @@
+@SwissMeal_HostAddress = http://localhost:5286
+
+GET {{SwissMeal_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
